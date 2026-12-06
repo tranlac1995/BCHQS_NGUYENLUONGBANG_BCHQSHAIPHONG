@@ -929,7 +929,25 @@ button {
     background: #eaf2ff;
     transform: translateY(-2px);
 }
+/* HIỂN THỊ ĐẦY ĐỦ BANNER TRÊN ĐIỆN THOẠI */
+@media screen and (max-width: 700px) {
+    .hero {
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        aspect-ratio: 1280 / 166;
+        background-image: url("banner-nguyen-luong-bang.webp");
+        background-size: contain !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+        padding: 0 !important;
+    }
 
+    .hero::before,
+    .hero::after {
+        display: none !important;
+    }
+}
 </style>
  </head>
  <body>
