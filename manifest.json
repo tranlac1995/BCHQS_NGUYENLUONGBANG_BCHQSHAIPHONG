@@ -1,11 +1,11 @@
 
 {
-  "id": "/Tieudoanphonghoa23_Quankhu1/",
-  "name": "Phòng Hồ Chí Minh - Tieudoanphonghoa23_Quankhu1,
-  "short_name": "Tieudoanphonghoa23_Quankhu1",
-  "description": "Ứng dụng Phòng Hồ Chí Minh - Tieudoanphonghoa23_Quankhu1",
-  "start_url": "/Tieudoanphonghoa23_Quankhu1/",
-  "scope": "/Tieudoanphonghoa23_Quankhu1/",
+  "id": "/BCHQS_NGUYENLUONGBANG_BCHQSHAIPHONG/",
+  "name": "BCHQS_NGUYENLUONGBANG_BCHQSHAIPHONG,
+  "short_name": "BCHQS_NGUYENLUONGBANG_BCHQSHAIPHONG",
+  "description": "BCHQS_NGUYENLUONGBANG_BCHQSHAIPHONG",
+  "start_url": "/BCHQS_NGUYENLUONGBANG_BCHQSHAIPHONG/",
+  "scope": "/BCHQS_NGUYENLUONGBANG_BCHQSHAIPHONG/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#ffffff",
