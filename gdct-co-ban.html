@@ -1,0 +1,195 @@
+﻿
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123d2b">
+<title>Giáo dục chính trị - Phòng Hồ Chí Minh</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  min-height: 100vh;
+  padding: 20px;
+  color: #183b2c;
+  background:
+    linear-gradient(rgba(225,238,225,0.55), rgba(225,238,225,0.55)),
+    url("background.jpg") center center / cover no-repeat fixed;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* HỌA TIẾT NỀN */
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+body::before {
+  width: 550px;
+  height: 550px;
+  top: -190px;
+  right: -150px;
+  border: 2px solid rgba(255,255,255,0.18);
+  box-shadow:
+    0 0 0 25px rgba(255,255,255,0.05),
+    0 0 0 55px rgba(255,255,255,0.04),
+    0 0 100px rgba(255,255,255,0.15);
+}
+
+body::after {
+  width: 450px;
+  height: 450px;
+  bottom: -180px;
+  left: -130px;
+  border: 2px solid rgba(255,255,255,0.18);
+  box-shadow:
+    0 0 0 25px rgba(255,255,255,0.05),
+    0 0 0 55px rgba(255,255,255,0.04),
+    0 0 100px rgba(255,255,255,0.15);
+}
+
+/* TIÊU ĐỀ */
+header {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 22px 20px;
+  text-align: center;
+  background: rgba(255,255,255,0.88);
+  border-radius: 18px;
+  box-shadow: 0 5px 18px rgba(25,65,50,0.12);
+  border-bottom: 4px solid #c9a64d;
+  backdrop-filter: blur(8px);
+}
+
+header h1 {
+  color: #17452f;
+  font-size: 1.8rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* KHU VỰC CHÍNH */
+section {
+  position: relative;
+  z-index: 1;
+  max-width: 1150px;
+  margin: 30px auto;
+}
+
+.back-button {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 11px 19px;
+  background: #24543d;
+  color: white;
+  text-decoration: none;
+  border-radius: 9px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(20,55,40,0.15);
+  transition: 0.25s;
+}
+
+.back-button:hover {
+  background: #347452;
+  transform: translateY(-2px);
+}
+
+/* SƠ ĐỒ 4 CHỨC NĂNG */
+.diagram {
+  position:relative; width:min(100%,700px); height:410px; margin:auto;
+  border-radius:28px; background:rgba(255,255,255,.65);
+  border:1px solid #fff; box-shadow:0 12px 35px #183b2c22;
+  backdrop-filter:blur(8px); isolation:isolate;
+}
+
+
+.category,.main-node {position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border-radius:50%;transform:translate(-50%,-50%);color:white;border:4px solid #dfbd63;box-shadow:0 9px 22px #173b2940,inset 0 0 0 5px #ffffff22;}
+.category {width:120px;height:120px;padding:12px;text-decoration:none;transition:transform .25s,box-shadow .25s;}
+.category:hover,.category:focus-visible {transform:translate(-50%,-50%) scale(1.07);box-shadow:0 12px 28px #173b2955,inset 0 0 0 5px #ffffff33;outline:2px solid #fff;outline-offset:3px;}
+.circle-top {left:24%;top:25%;background:linear-gradient(145deg,#43865c,#17452f);}
+.circle-left {left:76%;top:25%;background:linear-gradient(145deg,#397eac,#153b70);}
+.circle-bottom-left {left:24%;top:75%;background:linear-gradient(145deg,#a68139,#694a1c);}
+.circle-bottom-right {left:76%;top:75%;background:linear-gradient(145deg,#638a49,#294c2b);}
+.category-icon {font-size:2rem;margin-bottom:7px;}
+.category h3 {font-size:.75rem;line-height:1.3;}
+.main-node {left:50%;top:50%;width:180px;height:180px;padding:8px;background:linear-gradient(145deg,#286345,#123d2b);z-index:2;}
+.main-icon {font-size:2.8rem;color:#ffda66;margin-bottom:4px;}
+.main-node h2 {font-size:1.1rem;line-height:1.3;}
+.note {margin-top:25px;padding:17px 20px;text-align:center;color:#405e49;background:rgba(255,255,255,.78);border-radius:12px;font-size:.95rem;border-left:5px solid #c9a64d;box-shadow:0 5px 15px #183b2c12;}
+@media(max-width:600px){body{padding:12px;background-attachment:scroll;}header h1{font-size:1.35rem;}section{margin:20px auto;}.diagram{height:390px;}.category{width:clamp(90px,26vw,120px);height:clamp(90px,26vw,120px);padding:7px;border-width:3px;}.category h3{font-size:clamp(10px,2.5vw,13px);}.category-icon{font-size:1.6rem;}.main-node{width:clamp(125px,37vw,170px);height:clamp(125px,37vw,170px);}.main-node h2{font-size:.68rem;}}
+@media(prefers-reduced-motion:reduce){.category{transition:none;}}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>GIÁO DỤC CHÍNH TRỊ</h1>
+</header>
+
+<section>
+
+<a href="thuvien.html" class="back-button">⏪ Quay lại thư viện</a>
+
+<div class="diagram">
+
+<!-- HÌNH TRÒN PHÍA TRÊN -->
+  <a href="gdct-csm.html" class="category circle-top">
+    <div class="category-icon">👥</div>
+    <h3>GIÁO DỤC CSM</h3>
+  </a>
+
+  <!-- HÌNH TRÒN BÊN TRÁI -->
+  <a href="gdct-hsq-ch.html" class="category circle-left">
+    <div class="category-icon">🎖️</div>
+    <h3>GIÁO DỤC HSQ – CH</h3>
+  </a>
+
+  <!-- KHỐI TRUNG TÂM -->
+  <div class="main-node">
+    <div class="main-icon">★</div>
+    <h2>GIÁO DỤC<br>CHÍNH TRỊ</h2>
+
+  </div>
+
+
+
+  <!-- HÌNH TRÒN PHÍA DƯỚI BÊN TRÁI -->
+  <a href="gdct-lylich-chinhtri.html"
+     class="category circle-bottom-left">
+    <div class="category-icon">📋</div>
+    <h3>LÝ LUẬN CHÍNH TRỊ</h3>
+  </a>
+
+  <!-- HÌNH TRÒN PHÍA DƯỚI BÊN PHẢI -->
+  <a href="gdct-dqtv.html"
+     class="category circle-bottom-right">
+    <div class="category-icon">★</div>
+    <h3>GIÁO DỤC DÂN QUÂN TỰ VỆ</h3>
+  </a>
+
+</div>
+
+<div class="note">
+  <strong>BCH QS XÃ THĂNG AN</strong> – Nơi tổ chức các hoạt động
+  giáo dục chính trị, tư tưởng, giáo dục truyền thống trong đơn vị.
+</div>
+
+</section>
+
+</body>
+</html>

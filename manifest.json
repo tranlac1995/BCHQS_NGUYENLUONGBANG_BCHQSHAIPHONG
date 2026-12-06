@@ -1,0 +1,25 @@
+
+{
+  "id": "/Tieudoanphonghoa23_Quankhu1/",
+  "name": "Phòng Hồ Chí Minh - Tieudoanphonghoa23_Quankhu1,
+  "short_name": "Tieudoanphonghoa23_Quankhu1",
+  "description": "Ứng dụng Phòng Hồ Chí Minh - Tieudoanphonghoa23_Quankhu1",
+  "start_url": "/Tieudoanphonghoa23_Quankhu1/",
+  "scope": "/Tieudoanphonghoa23_Quankhu1/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#123b65",
+"icons": [
+  {
+    "src": "./icon-192.png",
+    "sizes": "192x192",
+    "type": "image/png"
+  },
+  {
+    "src": "./icon-512.png",
+    "sizes": "512x512",
+    "type": "image/png"
+  }
+ ]
+}
